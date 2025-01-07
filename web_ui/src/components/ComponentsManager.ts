@@ -1,5 +1,3 @@
-
-
 export interface ComponentRegister {
     name: string;
     type: string;
