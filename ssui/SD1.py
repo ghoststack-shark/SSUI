@@ -181,6 +181,3 @@ def SD1LatentDecode(config, model: SD1Model, latent: SD1Latent):
     image = decode_latents(model.vae, latent.tensor)
     return Image(image)
 
-
-def SD1IPAdapter(config):
-    pass
