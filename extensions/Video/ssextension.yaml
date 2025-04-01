@@ -1,0 +1,14 @@
+name: Video
+version: 0.1.0
+server:
+  venv: shared
+  extension_dependencies:
+    - Image
+  dependencies:
+    - numpy = ^1.21.2
+  main: image_extension.py
+
+web_ui:
+  dist: dist/
+  main: main.js
+  
