@@ -1,8 +1,9 @@
 import React, { Component } from "react";
 import { Section, SectionCard } from "@blueprintjs/core";
 import { ControlerRef } from "ssui_components";
+import './Details.css';
 
-type ScriptDetails = {
+interface ScriptDetails {
     [key: string]: {
         [key: string]: {
             controler: string;
@@ -146,9 +147,11 @@ export class DetailsPanel extends Component<DetailsProps, DetailsState> {
 
     renderContent = (details: ScriptDetails): React.ReactNode => {
         return (
-            <div>
+            <div className="details-container">
                 <h3>Details</h3>
-                {this.renderControllers(details)}
+                <div className="details-scrollable">
+                    {this.renderControllers(details)}
+                </div>
             </div>
         );
     }
